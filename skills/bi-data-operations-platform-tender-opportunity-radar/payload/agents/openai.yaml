@@ -1,0 +1,19 @@
+display_name: "BI数据运营平台招投标商机雷达"
+display_name_en: "BI Data Operations Platform Tender Opportunity Radar"
+short_description: "发现BI数据运营平台招投标线索并核验数据源、指标口径、报表看板与接口边界"
+description: "查询BI数据运营平台、数据分析平台、报表与可视化平台、经营分析驾驶舱及自助式BI工具的采购、中标与采购意向公告；默认全国近30个自然日第1页，按需核验建设性质、功能范围、数据源与指标口径、部署许可、历史数据迁移、接口集成、信创与等保要求及金额口径，分析默认近6个月有限样本。区分软件新建、升级改造、订阅许可、接口实施、运营服务与运维；纯数据治理平台、数据仓库湖仓建设、数据标准编制、数据标注采集、大屏显示硬件及未明确含BI或数据运营模块的OA、ERP、财务系统不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $bi-data-operations-platform-tender-opportunity-radar 查找BI数据运营平台招投标商机，并依据公告核验数据源、指标口径、报表看板与接口集成边界。"
+examples_zh:
+  - "查全国近30天BI数据运营平台采购公告，先看第1页。"
+  - "核验这份BI平台招标是否包含数据源接入、指标口径、自助分析、可视化看板、固定报表、权限审计和接口集成。"
+  - "分析近6个月BI数据运营平台招投标公告的地区分布，区分软件新建、升级改造和运营服务，说明样本范围与限制。"
+examples_en:
+  - "Find BI data operations platform procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this BI platform tender covers data source connections, indicator definitions, self-service analytics, visual dashboards, scheduled reports, permissions and system interfaces."
+  - "Analyze the regional distribution of BI data operations platform tenders over the last six months, separating new builds, upgrades and operations services, and state the sample limits."
+interface:
+  display_name: "BI数据运营平台招投标商机雷达"
+  short_description: "发现BI数据运营平台招投标线索并核验数据源、指标口径、报表看板与接口边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $bi-data-operations-platform-tender-opportunity-radar 查找并核验BI数据运营平台招投标商机。"
